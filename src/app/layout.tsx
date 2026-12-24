@@ -24,7 +24,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  metadataBase: new URL(`${site.url}/`),
   title: {
     default: `${site.name} | Conseil en gestion de patrimoine en Mayenne`,
     template: `%s | ${site.name}`,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   creator: site.advisor,
   publisher: site.name,
   alternates: {
-    canonical: "/",
+    canonical: `${site.url}/`,
   },
   openGraph: {
     type: "website",

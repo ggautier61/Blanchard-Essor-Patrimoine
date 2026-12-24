@@ -6,13 +6,13 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: site.url,
+      url: `${site.url}/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
     },
     {
-      url: `${site.url}/contact`,
+      url: `${site.url}/contact/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,

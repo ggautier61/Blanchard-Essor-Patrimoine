@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description: `Contactez ${site.advisor}, ${site.role.toLowerCase()} à ${site.area}. ${site.offer}. Téléphone : ${site.phone}.`,
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: `${site.url}/contact/` },
 };
 
 const contactDetails = [

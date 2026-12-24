@@ -1,3 +1,8 @@
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://ggautier61.github.io/Blanchard-Essor-Patrimoine"
+).replace(/\/$/, "");
+
 export const site = {
   name: "Blanchard Essor & Patrimoine",
   brandFirstLine: "BLANCHARD",
@@ -8,7 +13,7 @@ export const site = {
   phone: "06 87 93 46 49",
   phoneHref: "tel:+33687934649",
   email: "contact@blanchard-essor-patrimoine.fr",
-  url: "https://www.blanchard-essor-patrimoine.fr",
+  url: siteUrl,
   domain: "www.blanchard-essor-patrimoine.fr",
   area: "Mayenne (53) & alentours",
   appointments: "Rendez-vous à domicile ou en visio",
